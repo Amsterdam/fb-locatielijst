@@ -25,12 +25,6 @@ updates:
       - dependency-name: "azure-storage-blob"
         versions:
           - "> 12.27.1"
-      - dependency-name: "Django"
-        versions:
-          - ">= 6"
-      - dependency-name: "django"
-        versions:
-          - ">= 6"
 
   - package-ecosystem: "github-actions"
     directory: "/"
