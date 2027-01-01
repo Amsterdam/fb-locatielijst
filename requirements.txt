@@ -6,7 +6,7 @@
 #
 amsterdam-django-oidc==0.2.4
     # via -r requirements.in
-asgiref==3.13.0
+asgiref==3.14.0
     # via django
 azure-core==1.41.0
     # via
@@ -17,7 +17,7 @@ azure-core==1.41.0
     #   azure-keyvault-secrets
     #   azure-storage-blob
     #   django-storages
-azure-identity==1.27.0
+azure-identity==1.27.1
     # via -r requirements.in
 azure-keyvault==4.2.0
     # via -r requirements.in
@@ -60,9 +60,9 @@ django-storages[azure]==1.14.6
     # via -r requirements.in
 googleapis-common-protos==1.76.0
     # via opentelemetry-exporter-otlp-proto-grpc
-grpcio==1.85.4
+grpcio==1.86.1
     # via opentelemetry-exporter-otlp-proto-grpc
-idna==3.20
+idna==3.22
     # via requests
 isodate==0.7.2
     # via
@@ -72,7 +72,7 @@ isodate==0.7.2
     #   azure-storage-blob
 mozilla-django-oidc==5.0.2
     # via amsterdam-django-oidc
-msal==1.39.0
+msal==1.40.0
     # via
     #   azure-identity
     #   msal-extensions
@@ -142,7 +142,7 @@ packaging==26.4
     # via
     #   django-csp
     #   opentelemetry-instrumentation
-protobuf==7.36.2
+protobuf==7.37.1
     # via
     #   googleapis-common-protos
     #   opentelemetry-proto
@@ -176,7 +176,7 @@ typing-extensions==4.16.0
     #   opentelemetry-exporter-otlp-proto-grpc
     #   opentelemetry-sdk
     #   opentelemetry-semantic-conventions
-urllib3==2.8.0
+urllib3==2.8.1
     # via requests
 uwsgi==2.0.31
     # via -r requirements.in

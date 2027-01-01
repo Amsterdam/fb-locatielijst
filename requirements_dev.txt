@@ -4,11 +4,11 @@
 #
 #    pip-compile --allow-unsafe --output-file=requirements_dev.txt requirements_dev.in
 #
-asgiref==3.13.0
+asgiref==3.14.0
     # via django
 cffi==2.1.1
     # via cryptography
-coverage[toml]==7.17.5
+coverage[toml]==7.18.1
     # via pytest-cov
 cryptography==50.0.2
     # via pyopenssl
@@ -18,7 +18,7 @@ iniconfig==2.3.1
     # via pytest
 markupsafe==3.0.4
     # via werkzeug
-model-bakery==1.25.0
+model-bakery==1.26.0
     # via -r requirements_dev.in
 packaging==26.4
     # via pytest
@@ -30,9 +30,9 @@ pluggy==1.7.0
     #   pytest-cov
 pycparser==3.12
     # via cffi
-pygments==2.21.0
+pygments==2.21.1
     # via pytest
-pyopenssl==26.4.0
+pyopenssl==26.5.1
     # via -r requirements_dev.in
 pytest==9.2.0
     # via
